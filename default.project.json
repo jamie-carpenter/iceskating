@@ -1,0 +1,137 @@
+{
+  "emitLegacyScripts": false,
+  "name": "iceskating",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Source": {
+        "$className": "Folder",
+        "Features": {
+          "$className": "Folder",
+          "App": {
+            "$className": "Folder",
+            "UI": {
+              "$className": "Folder",
+              "Components": {
+                "$className": "Folder",
+                "Icon": {
+                  "$path": "src/features/app/ui/components/Icon.luau"
+                },
+                "Label": {
+                  "$path": "src/features/app/ui/components/Label.luau"
+                },
+                "Panel": {
+                  "$path": "src/features/app/ui/components/Panel.luau"
+                },
+                "PillButton": {
+                  "$path": "src/features/app/ui/components/PillButton.luau"
+                },
+                "SmallButton": {
+                  "$path": "src/features/app/ui/components/SmallButton.luau"
+                }
+              },
+              "RootUI": {
+                "$path": "src/features/app/ui/RootUI.luau"
+              },
+              "Theme": {
+                "$path": "src/features/app/ui/Theme.luau"
+              }
+            }
+          },
+          "Skating": {
+            "$className": "Folder",
+            "SkatingServiceClient": {
+              "$path": "src/features/skating/SkatingServiceClient.luau"
+            }
+          }
+        },
+        "Core": {
+          "$className": "Folder",
+          "Platform": {
+            "$className": "Folder",
+            "SoundPlayer": {
+              "$path": "src/core/platform/SoundPlayer.luau"
+            }
+          },
+          "UI": {
+            "$className": "Folder",
+            "AutoScaledFrame": {
+              "$path": "src/core/ui/AutoScaledFrame.luau"
+            },
+            "SyncedClock": {
+              "$path": "src/core/ui/SyncedClock.luau"
+            },
+            "ViewportSize": {
+              "$path": "src/core/ui/ViewportSize.luau"
+            }
+          },
+          "Util": {
+            "$className": "Folder",
+            "GatedHandlers": {
+              "$path": "src/core/util/GatedHandlers.luau"
+            },
+            "RandomUtils": {
+              "$path": "src/core/util/RandomUtils.luau"
+            },
+            "RetryAsync": {
+              "$path": "src/core/util/RetryAsync.luau"
+            }
+          }
+        },
+        "Game": {
+          "$className": "Folder",
+          "Assets": {
+            "$className": "Folder",
+            "AssetIds": {
+              "$path": "src/game/assets/AssetIds.luau"
+            },
+            "Sounds": {
+              "$path": "src/game/assets/Sounds.luau"
+            }
+          },
+          "Data": {
+            "$path": "src/game/Data.luau"
+          },
+          "GameConfig": {
+            "$path": "src/game/GameConfig.luau"
+          }
+        },
+        "StartUp": {
+          "$className": "Folder",
+          "MountUI": {
+            "$path": "src/startup/MountUI.luau"
+          },
+          "Client": {
+            "$path": "src/startup/Client.client.luau"
+          }
+        }
+      },
+      "Packages": {
+        "$path": "Packages"
+      }
+    },
+    "ServerScriptService": {
+      "Features": {
+        "$className": "Folder",
+        "Skating": {
+          "$className": "Folder",
+          "SkatingServiceServer": {
+            "$path": "src/features/skating/SkatingServiceServer.luau"
+          }
+        }
+      },
+      "Core": {
+        "$className": "Folder"
+      },
+      "Game": {
+        "$className": "Folder"
+      },
+      "StartUp": {
+        "$className": "Folder",
+        "Server": {
+          "$path": "src/startup/Server.server.luau"
+        }
+      }
+    }
+  }
+}

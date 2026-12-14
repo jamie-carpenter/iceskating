@@ -1,0 +1,14 @@
+{
+  "name": "iceskating",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:rojo": "node tools/genFeatureTree.js",
+    "watch:rojo": "chokidar \"src/**/*\" -c \"npm run build:rojo\"",
+    "sync:studio": "node tools/devServer.js",
+    "assets:upload": "node tools/openCloud.js upload"
+  },
+  "dependencies": {
+    "chokidar-cli": "^3.0.0"
+  }
+}

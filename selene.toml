@@ -1,0 +1,5 @@
+std = "roblox"
+
+[rules]
+# Vide components mix properties and children in one table by design.
+mixed_table = "allow"
