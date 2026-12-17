@@ -1,6 +1,8 @@
--- Small secondary button (Skip, Cancel, ...), styled like TurnButton: sinks into its shadow when pressed.
+-- Candy pill button (Figma "Pill Button"): optional icon plus a label, a stitched edge, and it
+-- sinks into its lip when pressed.
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
+local Icon = require(ReplicatedStorage.Source.Features.App.UI.Components.Icon)
 local Label = require(ReplicatedStorage.Source.Features.App.UI.Components.Label)
 local Panel = require(ReplicatedStorage.Source.Features.App.UI.Components.Panel)
 local Theme = require(ReplicatedStorage.Source.Features.App.UI.Theme)
@@ -15,8 +17,11 @@ local SHADOW_UP, SHADOW_DOWN = 6, 2
 
 export type Props = {
 	text: string | () -> string,
+	-- icon name from Theme.icons, shown before the label
+	icon: string?,
+	-- candy style (default white); or color, a base colour to derive one from
+	style: Theme.CandyStyle?,
 	color: Color3?,
-	textColor: Color3?,
 	width: number?,
 	onActivated: () -> (),
 	LayoutOrder: number?,
@@ -26,6 +31,7 @@ export type Props = {
 return function(props: Props)
 	local pressed = source(false)
 	local width = props.width or 180
+	local style = props.style or (if props.color then Theme.candyFrom(props.color) else Theme.candy.white)
 	local shadow = spring(function()
 		return if pressed() then SHADOW_DOWN else SHADOW_UP
 	end, 0.1)
@@ -48,13 +54,24 @@ return function(props: Props)
 			Shadow = function()
 				return math.round(shadow())
 			end,
-			Color = props.color or Theme.colors.cream,
+			Style = style,
+			Stitch = true,
 			children = {
+				create("UIListLayout")({
+					FillDirection = Enum.FillDirection.Horizontal,
+					HorizontalAlignment = Enum.HorizontalAlignment.Center,
+					VerticalAlignment = Enum.VerticalAlignment.Center,
+					SortOrder = Enum.SortOrder.LayoutOrder,
+					Padding = UDim.new(0, 8),
+				}),
+				if props.icon then Icon({ icon = props.icon, size = 36, LayoutOrder = 1 }) else nil,
 				Label({
 					Text = props.text,
 					TextSize = 26,
-					Color = props.textColor or Theme.colors.ink,
-					Size = UDim2.fromScale(1, 1),
+					Color = style.text,
+					StrokeColor = style.textStroke,
+					StrokeThickness = 3,
+					LayoutOrder = 2,
 				}),
 			},
 		}),

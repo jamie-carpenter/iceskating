@@ -10,10 +10,11 @@ type Reactive<T> = T | () -> T
 export type Props = {
 	Name: string?,
 	Text: Reactive<string>,
-	TextSize: number?,
+	TextSize: Reactive<number>?,
 	Font: Font?,
 	Color: Reactive<Color3>?,
-	StrokeColor: Color3?,
+	-- text outline; a reactive colour can be nil to hide it
+	StrokeColor: (Color3 | () -> Color3?)?,
 	StrokeThickness: number?,
 	Size: UDim2?,
 	AutomaticSize: Enum.AutomaticSize?,
@@ -25,6 +26,7 @@ export type Props = {
 	RichText: boolean?,
 	Visible: Reactive<boolean>?,
 	TextTransparency: Reactive<number>?,
+	ZIndex: number?,
 }
 
 return function(props: Props)
@@ -41,6 +43,7 @@ return function(props: Props)
 		Position = props.Position or UDim2.new(),
 		AnchorPoint = props.AnchorPoint or Vector2.zero,
 		LayoutOrder = props.LayoutOrder or 0,
+		ZIndex = props.ZIndex or 1,
 		TextXAlignment = props.TextXAlignment or Enum.TextXAlignment.Center,
 		TextWrapped = props.TextWrapped or false,
 		RichText = props.RichText or false,
@@ -48,7 +51,15 @@ return function(props: Props)
 
 		if props.StrokeColor
 			then create("UIStroke")({
-				Color = props.StrokeColor,
+				Color = function()
+					local stroke = props.StrokeColor
+					local color = if type(stroke) == "function" then stroke() else stroke
+					return color or Color3.new(1, 1, 1)
+				end,
+				Transparency = function()
+					local stroke = props.StrokeColor
+					return if type(stroke) == "function" and stroke() == nil then 1 else 0
+				end,
 				Thickness = props.StrokeThickness or 3,
 				ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual,
 				LineJoinMode = Enum.LineJoinMode.Round,

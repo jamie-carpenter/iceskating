@@ -14,6 +14,9 @@
               "$className": "Folder",
               "Components": {
                 "$className": "Folder",
+                "CurrencyPill": {
+                  "$path": "src/features/app/ui/components/CurrencyPill.luau"
+                },
                 "Icon": {
                   "$path": "src/features/app/ui/components/Icon.luau"
                 },
@@ -28,7 +31,13 @@
                 },
                 "SmallButton": {
                   "$path": "src/features/app/ui/components/SmallButton.luau"
+                },
+                "Stitch": {
+                  "$path": "src/features/app/ui/components/Stitch.luau"
                 }
+              },
+              "HudRoot": {
+                "$path": "src/features/app/ui/HudRoot.luau"
               },
               "RootUI": {
                 "$path": "src/features/app/ui/RootUI.luau"
@@ -38,10 +47,208 @@
               }
             }
           },
+          "Avatar": {
+            "$className": "Folder",
+            "AvatarCatalog": {
+              "$path": "src/features/avatar/AvatarCatalog.luau"
+            },
+            "AvatarServiceClient": {
+              "$path": "src/features/avatar/AvatarServiceClient.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "AvatarPickerRoot": {
+                "$path": "src/features/avatar/ui/AvatarPickerRoot.luau"
+              }
+            }
+          },
+          "Choreo": {
+            "$className": "Folder",
+            "ChoreoServiceClient": {
+              "$path": "src/features/choreo/ChoreoServiceClient.luau"
+            },
+            "TrickCatalog": {
+              "$path": "src/features/choreo/TrickCatalog.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "ChoreoRoot": {
+                "$path": "src/features/choreo/ui/ChoreoRoot.luau"
+              }
+            }
+          },
+          "Coach": {
+            "$className": "Folder",
+            "CoachCatalog": {
+              "$path": "src/features/coach/CoachCatalog.luau"
+            },
+            "CoachServiceClient": {
+              "$path": "src/features/coach/CoachServiceClient.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "CoachRoot": {
+                "$path": "src/features/coach/ui/CoachRoot.luau"
+              }
+            }
+          },
+          "Competition": {
+            "$className": "Folder",
+            "CompetitionServiceClient": {
+              "$path": "src/features/competition/CompetitionServiceClient.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "CompetitionRoot": {
+                "$path": "src/features/competition/ui/CompetitionRoot.luau"
+              }
+            }
+          },
+          "Performance": {
+            "$className": "Folder",
+            "BroadcastCamera": {
+              "$path": "src/features/performance/BroadcastCamera.luau"
+            },
+            "PerformanceServiceClient": {
+              "$path": "src/features/performance/PerformanceServiceClient.luau"
+            },
+            "RhythmAudio": {
+              "$path": "src/features/performance/RhythmAudio.luau"
+            },
+            "RhythmInput": {
+              "$path": "src/features/performance/RhythmInput.luau"
+            },
+            "RoutineChart": {
+              "$path": "src/features/performance/RoutineChart.luau"
+            },
+            "SkateEffects": {
+              "$path": "src/features/performance/SkateEffects.luau"
+            },
+            "SkaterMotion": {
+              "$path": "src/features/performance/SkaterMotion.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "BubbleButton": {
+                "$path": "src/features/performance/ui/BubbleButton.luau"
+              },
+              "NoteField": {
+                "$path": "src/features/performance/ui/NoteField.luau"
+              },
+              "PerformanceRoot": {
+                "$path": "src/features/performance/ui/PerformanceRoot.luau"
+              }
+            },
+            "WatchCamera": {
+              "$path": "src/features/performance/WatchCamera.luau"
+            }
+          },
+          "Round": {
+            "$className": "Folder",
+            "ResultsShow": {
+              "$path": "src/features/round/ResultsShow.luau"
+            },
+            "RevealTimeline": {
+              "$path": "src/features/round/RevealTimeline.luau"
+            },
+            "RoundServiceClient": {
+              "$path": "src/features/round/RoundServiceClient.luau"
+            },
+            "RoundThemes": {
+              "$path": "src/features/round/RoundThemes.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "RoundRoot": {
+                "$path": "src/features/round/ui/RoundRoot.luau"
+              }
+            }
+          },
           "Skating": {
             "$className": "Folder",
+            "SkatePoses": {
+              "$path": "src/features/skating/SkatePoses.luau"
+            },
+            "SkaterPoser": {
+              "$path": "src/features/skating/SkaterPoser.luau"
+            },
             "SkatingServiceClient": {
               "$path": "src/features/skating/SkatingServiceClient.luau"
+            }
+          },
+          "Spin": {
+            "$className": "Folder",
+            "SpinGauge": {
+              "$path": "src/features/spin/SpinGauge.luau"
+            },
+            "SpinInput": {
+              "$path": "src/features/spin/SpinInput.luau"
+            },
+            "SpinMotion": {
+              "$path": "src/features/spin/SpinMotion.luau"
+            },
+            "SpinPoses": {
+              "$path": "src/features/spin/SpinPoses.luau"
+            },
+            "SpinServiceClient": {
+              "$path": "src/features/spin/SpinServiceClient.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "SpinRoot": {
+                "$path": "src/features/spin/ui/SpinRoot.luau"
+              },
+              "SpinTrack": {
+                "$path": "src/features/spin/ui/SpinTrack.luau"
+              }
+            }
+          },
+          "Strength": {
+            "$className": "Folder",
+            "StrengthCatalog": {
+              "$path": "src/features/strength/StrengthCatalog.luau"
+            },
+            "StrengthServiceClient": {
+              "$path": "src/features/strength/StrengthServiceClient.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "StrengthRoot": {
+                "$path": "src/features/strength/ui/StrengthRoot.luau"
+              }
+            }
+          },
+          "Wardrobe": {
+            "$className": "Folder",
+            "FaceCamera": {
+              "$path": "src/features/wardrobe/FaceCamera.luau"
+            },
+            "MakeupCatalog": {
+              "$path": "src/features/wardrobe/MakeupCatalog.luau"
+            },
+            "OutfitCatalog": {
+              "$path": "src/features/wardrobe/OutfitCatalog.luau"
+            },
+            "UI": {
+              "$className": "Folder",
+              "HairCustomizer": {
+                "$path": "src/features/wardrobe/ui/HairCustomizer.luau"
+              },
+              "ItemCustomizer": {
+                "$path": "src/features/wardrobe/ui/ItemCustomizer.luau"
+              },
+              "MakeupCustomizer": {
+                "$path": "src/features/wardrobe/ui/MakeupCustomizer.luau"
+              },
+              "WardrobeRoot": {
+                "$path": "src/features/wardrobe/ui/WardrobeRoot.luau"
+              },
+              "WardrobeWidgets": {
+                "$path": "src/features/wardrobe/ui/WardrobeWidgets.luau"
+              }
+            },
+            "WardrobeServiceClient": {
+              "$path": "src/features/wardrobe/WardrobeServiceClient.luau"
             }
           }
         },
@@ -49,8 +256,14 @@
           "$className": "Folder",
           "Platform": {
             "$className": "Folder",
+            "CameraFx": {
+              "$path": "src/core/platform/CameraFx.luau"
+            },
             "SoundPlayer": {
               "$path": "src/core/platform/SoundPlayer.luau"
+            },
+            "TouchControls": {
+              "$path": "src/core/platform/TouchControls.luau"
             }
           },
           "UI": {
@@ -58,8 +271,14 @@
             "AutoScaledFrame": {
               "$path": "src/core/ui/AutoScaledFrame.luau"
             },
+            "Spring": {
+              "$path": "src/core/ui/Spring.luau"
+            },
             "SyncedClock": {
               "$path": "src/core/ui/SyncedClock.luau"
+            },
+            "UIParticles": {
+              "$path": "src/core/ui/UIParticles.luau"
             },
             "ViewportSize": {
               "$path": "src/core/ui/ViewportSize.luau"
@@ -67,6 +286,9 @@
           },
           "Util": {
             "$className": "Folder",
+            "CharacterUtils": {
+              "$path": "src/core/util/CharacterUtils.luau"
+            },
             "GatedHandlers": {
               "$path": "src/core/util/GatedHandlers.luau"
             },
@@ -84,6 +306,9 @@
             "$className": "Folder",
             "AssetIds": {
               "$path": "src/game/assets/AssetIds.luau"
+            },
+            "SongCatalog": {
+              "$path": "src/game/assets/SongCatalog.luau"
             },
             "Sounds": {
               "$path": "src/game/assets/Sounds.luau"
@@ -113,10 +338,70 @@
     "ServerScriptService": {
       "Features": {
         "$className": "Folder",
+        "Avatar": {
+          "$className": "Folder",
+          "AvatarServiceServer": {
+            "$path": "src/features/avatar/AvatarServiceServer.luau"
+          }
+        },
+        "Choreo": {
+          "$className": "Folder",
+          "ChoreoServiceServer": {
+            "$path": "src/features/choreo/ChoreoServiceServer.luau"
+          }
+        },
+        "Coach": {
+          "$className": "Folder",
+          "CoachServiceServer": {
+            "$path": "src/features/coach/CoachServiceServer.luau"
+          }
+        },
+        "Competition": {
+          "$className": "Folder",
+          "CompetitionServiceServer": {
+            "$path": "src/features/competition/CompetitionServiceServer.luau"
+          }
+        },
+        "Performance": {
+          "$className": "Folder",
+          "PerformanceServiceServer": {
+            "$path": "src/features/performance/PerformanceServiceServer.luau"
+          }
+        },
+        "Round": {
+          "$className": "Folder",
+          "RoundServiceServer": {
+            "$path": "src/features/round/RoundServiceServer.luau"
+          }
+        },
         "Skating": {
           "$className": "Folder",
           "SkatingServiceServer": {
             "$path": "src/features/skating/SkatingServiceServer.luau"
+          }
+        },
+        "Spin": {
+          "$className": "Folder",
+          "SpinServiceServer": {
+            "$path": "src/features/spin/SpinServiceServer.luau"
+          }
+        },
+        "Strength": {
+          "$className": "Folder",
+          "StrengthServiceServer": {
+            "$path": "src/features/strength/StrengthServiceServer.luau"
+          }
+        },
+        "Wardrobe": {
+          "$className": "Folder",
+          "CharacterMakeupServer": {
+            "$path": "src/features/wardrobe/CharacterMakeupServer.luau"
+          },
+          "CharacterOutfitServer": {
+            "$path": "src/features/wardrobe/CharacterOutfitServer.luau"
+          },
+          "WardrobeServiceServer": {
+            "$path": "src/features/wardrobe/WardrobeServiceServer.luau"
           }
         }
       },

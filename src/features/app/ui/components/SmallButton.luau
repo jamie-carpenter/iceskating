@@ -1,5 +1,5 @@
--- Compact pill button for panel cards (prices, Equip, Free!): optional icon plus a word or two.
--- Sinks into its shadow when pressed; greys out when disabled.
+-- Compact candy pill for panel cards (prices, Add, Free!): optional icon plus a word or two.
+-- Sinks into its lip when pressed; turns mauve when disabled.
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Icon = require(ReplicatedStorage.Source.Features.App.UI.Components.Icon)
@@ -44,6 +44,12 @@ return function(props: Props)
 	local shadow = spring(function()
 		return if pressed() or not enabled() then 1 else 4
 	end, 0.1)
+	local style = function(): Theme.CandyStyle
+		if not enabled() then
+			return Theme.candy.mauve
+		end
+		return Theme.candyFrom(read(props.color or Theme.colors.gold))
+	end
 
 	return create("Frame")({
 		Name = "SmallButton",
@@ -67,9 +73,7 @@ return function(props: Props)
 			Shadow = function()
 				return math.round(shadow())
 			end,
-			Color = function()
-				return if enabled() then read(props.color or Theme.colors.gold) else Color3.fromHex("EADCCB")
-			end,
+			Style = style,
 			children = {
 				create("UIListLayout")({
 					FillDirection = Enum.FillDirection.Horizontal,
@@ -92,8 +96,12 @@ return function(props: Props)
 					Text = props.text,
 					TextSize = props.textSize or 22,
 					Color = function()
-						return if enabled() then read(props.textColor or Theme.colors.ink) else Theme.colors.inkSoft
+						return if props.textColor and enabled() then read(props.textColor) else style().text
 					end,
+					StrokeColor = function()
+						return style().textStroke
+					end,
+					StrokeThickness = 2,
 					LayoutOrder = 2,
 				}),
 			},

@@ -10,7 +10,8 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const MANIFEST = path.join(ROOT, "assets", "manifest.json");
 const CONFIG = {
-	userId: 1530599198,
+	// the account that owns this game and the API key in .env
+	userId: 2281359296,
 	universeId: 10787670904,
 };
 

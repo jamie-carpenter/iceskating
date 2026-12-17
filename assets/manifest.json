@@ -1,1 +1,95 @@
-{ "assets": {}, "products": {} }
+{
+	"assets": {
+		"icon-coin": {
+			"assetId": 77908153549835,
+			"assetType": "Image",
+			"file": "assets/ui/icon-coin.png"
+		},
+		"icon-gem": {
+			"assetId": 121736554331478,
+			"assetType": "Image",
+			"file": "assets/ui/icon-gem.png"
+		},
+		"icon-shop": {
+			"assetId": 91566232807603,
+			"assetType": "Image",
+			"file": "assets/ui/icon-shop.png"
+		},
+		"icon-wardrobe": {
+			"assetId": 116019748778714,
+			"assetType": "Image",
+			"file": "assets/ui/icon-wardrobe.png"
+		},
+		"icon-trophy": {
+			"assetId": 119311828048768,
+			"assetType": "Image",
+			"file": "assets/ui/icon-trophy.png"
+		},
+		"icon-gift": {
+			"assetId": 105821338433253,
+			"assetType": "Image",
+			"file": "assets/ui/icon-gift.png"
+		},
+		"icon-settings": {
+			"assetId": 87014084216913,
+			"assetType": "Image",
+			"file": "assets/ui/icon-settings.png"
+		},
+		"icon-skate": {
+			"assetId": 114838558975841,
+			"assetType": "Image",
+			"file": "assets/ui/icon-skate.png"
+		},
+		"icon-snowflake": {
+			"assetId": 85341533254128,
+			"assetType": "Image",
+			"file": "assets/ui/icon-snowflake.png"
+		},
+		"icon-lock": {
+			"assetId": 104028098048239,
+			"assetType": "Image",
+			"file": "assets/ui/icon-lock.png"
+		},
+		"icon-star": {
+			"assetId": 137314238273347,
+			"assetType": "Image",
+			"file": "assets/ui/icon-star.png"
+		},
+		"icon-crown": {
+			"assetId": 96725198308733,
+			"assetType": "Image",
+			"file": "assets/ui/icon-crown.png"
+		},
+		"art-tiara": {
+			"assetId": 78286479079092,
+			"assetType": "Image",
+			"file": "assets/ui/art-tiara.png"
+		},
+		"art-dress": {
+			"assetId": 129285637600885,
+			"assetType": "Image",
+			"file": "assets/ui/art-dress.png"
+		},
+		"art-skates": {
+			"assetId": 111421564120457,
+			"assetType": "Image",
+			"file": "assets/ui/art-skates.png"
+		},
+		"stitch-dash-h": {
+			"assetId": 86384959277088,
+			"assetType": "Image",
+			"file": "assets/ui/stitch-dash-h.png"
+		},
+		"stitch-dash-v": {
+			"assetId": 91153896827025,
+			"assetType": "Image",
+			"file": "assets/ui/stitch-dash-v.png"
+		},
+		"stitch-corner": {
+			"assetId": 105381991591532,
+			"assetType": "Image",
+			"file": "assets/ui/stitch-corner.png"
+		}
+	},
+	"products": {}
+}
